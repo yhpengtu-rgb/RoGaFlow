@@ -5,9 +5,9 @@ output: "./output"
 dataset:
   dataset: "NuscDataset"
   version: "mini"
-  base_dir: /dataset/nuScenes/v1.0-mini
-  image_dir: /dataset/nuScenes/nuScenes_clip
-  road_gt_dir: /dataset/nuScenes/nuScenes_road_gt
+  base_dir: ./dataset/nuScenes/v1.0-mini
+  image_dir: ./dataset/nuScenes/nuScenes_clip
+  road_gt_dir: ./dataset/nuScenes/nuScenes_road_gt
   replace_name: False
   clip_list:
     - "scene-0655"
